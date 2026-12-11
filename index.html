@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Visual Discovery | Explore Inspiration</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<header class="header">
+  <a class="logo" href="#">Visual<span>Discovery.</span></a>
+
+  <nav>
+    <a href="#explore">Explore</a>
+    <button id="show-favourites">♥ Favourites</button>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <p class="eyebrow">YOUR DAILY DOSE OF INSPIRATION</p>
+    <h1>Discover something<br><span>beautiful.</span></h1>
+    <p class="hero-description">
+      Explore photographs, ideas and inspiration from around the world.
+    </p>
+
+    <form id="search-form" class="search-form">
+      <input
+        id="search-input"
+        type="search"
+        placeholder="Search photography..."
+        autocomplete="off"
+      >
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <section id="explore" class="explore-section">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">EXPLORE THE WORLD</p>
+        <h2 id="gallery-title">Discover photos</h2>
+      </div>
+      <span id="photo-count"></span>
+    </div>
+
+    <div id="category-filters" class="category-filters"></div>
+
+    <p id="status">Loading photographs...</p>
+
+    <div id="gallery-grid" class="gallery-grid"></div>
+
+    <button id="load-more" class="load-more" hidden>
+      Load more photos
+    </button>
+
+  </section>
+</main>
+
+<footer>
+  <a class="logo" href="#">Visual<span>Discovery.</span></a>
+  <p>Discover beauty. Find inspiration.</p>
+  <p>Photos provided by Pixabay.</p>
+</footer>
+
+<div id="photo-modal" class="photo-modal">
+  <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+  <div class="modal-content">
+    <img id="modal-image" src="" alt="">
+    <p id="modal-description"></p>
+    <a id="modal-credit" href="#" target="_blank" rel="noopener noreferrer">
+      View photo on Pixabay
+    </a>
+  </div>
+</div>
+
+<script type="module" src="jsfolder/app.js"></script>
+<script type="module" src="jsfolder/data.js"></script>
+<script type="module" src="jsfolder/favourites.js"></script>
+<script type="module" src="jsfolder/filters.js"></script>
+<script type="module" src="jsfolder/gallery.js"></script>
+<script type="module" src="jsfolder/search.js"></script>
+<script type="module" src="jsfolder/modal.js"></script>
+
+</body>
+</html>

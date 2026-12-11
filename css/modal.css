@@ -1,0 +1,51 @@
+
+.photo-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, .93);
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.photo-modal.active {
+  display: flex;
+}
+
+.modal-content {
+  max-width: 1000px;
+  text-align: center;
+  color: white;
+}
+
+.modal-content img {
+  max-width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.modal-content p {
+  margin: 15px;
+}
+
+.modal-content a {
+  color: white;
+}
+
+.modal-close {
+  position: absolute;
+  right: 30px;
+  top: 15px;
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+.modal-open {
+  overflow: hidden;
+}
